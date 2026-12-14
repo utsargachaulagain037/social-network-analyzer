@@ -1,0 +1,149 @@
+Social Network Connection Analyzer
+Names are case-sensitive. Data stays in memory during this session.
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: Replace all data and undo history? Type yes: Sample loaded.
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: Alice: Bob, Carol
+Bob: Alice, David
+Carol: Alice, David
+David: Bob, Carol, Emma
+Emma: David
+Frank: (none)
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: First user: Second user: Mutual friends: Bob, Carol
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: First user: Second user: Shortest path (3 friendship(s)): Alice -> Bob -> David -> Emma
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: Name: David: 2 mutual friend(s)
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: 2 connected group(s)
+Group 1: Alice, Bob, Carol, David, Emma
+Group 2: Frank
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: First user: Second user: No connection found.
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: First user: Second user: Friendship added.
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: Last friendship change undone.
+
+1. Add user
+2. Search user / show friends
+3. Add friendship
+4. Remove friendship
+5. Mutual friends
+6. Shortest connection
+7. Friend suggestions
+8. Undo last friendship change
+9. Show network
+10. Show connected groups
+11. Load sample (replaces current network)
+0. Exit
+Choice: Goodbye.
